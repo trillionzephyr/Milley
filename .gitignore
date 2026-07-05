@@ -1,0 +1,2 @@
+# Transient clone used to install the last30days skill (symlinked into ~/.claude/skills)
+/last30days-skill/
